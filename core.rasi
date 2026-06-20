@@ -2,7 +2,7 @@
 
 * {
 	/*
-	background is transparent because yazi for some reason makes each component have its own background so we do this to bypass it making it one big colour.
+	background is transparent because rofi for some reason makes each component have its own background so we do this to bypass it making it one big colour.
 	text if not inherited will override any different text so for example inside element-text if we do not inherit it will override element selected text color.
 	border-color is just for simplicity sake so i dont need to give border color every single time.
 	*/	
