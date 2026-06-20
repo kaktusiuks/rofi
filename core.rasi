@@ -1,0 +1,60 @@
+@import "colors.rasi"
+
+* {
+	/*
+	background is transparent because yazi for some reason makes each component have its own background so we do this to bypass it making it one big colour.
+	text if not inherited will override any different text so for example inside element-text if we do not inherit it will override element selected text color.
+	border-color is just for simplicity sake so i dont need to give border color every single time.
+	*/	
+	background-color:  rgba(0,0,0,0);
+	text-color:  @foreground;
+	border-color: @foreground;
+	
+	active: #88E788;
+	dark: #1c1c1c;
+	light: #ddccbb;
+}
+
+window {
+    height:   50%;
+    width: 15%;
+    location: west;
+    anchor:   west;
+    border:  1px 1px 1px 1px;
+}
+
+inputbar {
+    background-color: @background-alt;
+    border: 0px 0px 1px 0px;
+}
+
+mainbox {
+    expand: true;
+    background-color: @background;
+}
+
+element-text {
+    background-color: inherit;
+    text-color:       inherit;
+    border-color: inherit;
+}
+
+element selected  normal{
+    background-color: @foreground;
+    text-color: @background;
+}
+
+element selected urgent {
+    background-color: @urgent;
+    text-color: @dark;
+}
+
+element selected active {
+    background-color: @active;
+    text-color: @dark;
+}
+
+error-message {
+    expand:           true;
+    background-color: rgba(83, 0, 0, 0.8);
+}

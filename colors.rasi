@@ -1,0 +1,7 @@
+* {
+    background:     #1a1112e6; 
+    background-alt: #271d1eff; 
+    foreground:     #f0dedfff; 
+    accent:         #ffb2baff; 
+    urgent:         #ffb4abff; 
+}
